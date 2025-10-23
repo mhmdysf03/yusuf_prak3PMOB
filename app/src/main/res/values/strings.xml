@@ -1,0 +1,21 @@
+<resources>
+<string name="app_name">yusuf_prak3PMOB</string>
+<string name="form_pendaftaran">FORM PENDAFTARAN</string>
+<string name="full_name">Nama Lengkap:</string>
+<string name="enter_your_full_name">Masukkan nama lengkap anda</string>
+<string name="username">Nama Pengguna:</string>
+<string name="enter_your_username">Masukkan nama pengguna</string>
+<string name="age">Umur:</string>
+<string name="enter_your_age">Masukkan umur anda</string>
+<string name="email">Alamat Email:</string>
+<string name="enter_your_email_address">Masukkan alamat email anda</string>
+<string name="gender">Jenis Kelamin:</string>
+<string name="laki_laki">Laki-laki</string>
+<string name="perempuan">Perempuan</string>
+<string name="password">Kata Sandi:</string>
+<string name="enter_your_password">Masukkan kata sandi</string>
+<string name="confirm_password">Konfirmasi Kata Sandi:</string>
+<string name="re_enter_your_password">Ulangi kata sandi anda</string>
+<string name="submit">Kirim</string>
+<string name="registration_result">Hasil Pendaftaran</string>
+</resources>
